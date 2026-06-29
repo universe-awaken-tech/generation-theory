@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "generativism"
+version = "1.0.0"
+authors = [
+  { name = "Jun Zhao", email = "contact@universeawaken.tech" }
+]
+description = "Awaken-Φ Core — Generativism Axiom System Topology Evolution Engine"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.24.0"
+]
+classifiers = [
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Windows",
+  "Operating System :: Linux",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+
+[project.urls]
+"Homepage" = "https://gitee.com/universe-awaken-tech/generativism"
+"Bug Tracker" = "https://gitee.com/universe-awaken-tech/generativism/issues"
+"Documentation" = "https://gitee.com/universe-awaken-tech/generativism/blob/main/README_CN.md"

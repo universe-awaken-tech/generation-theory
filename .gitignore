@@ -1,0 +1,35 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop/
+dist/
+egg-info/
+*.egg
+*.egg-info/
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# 本地运行日志、输出
+*.log
+*.out
+result_output/
+tmp_data/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 测试缓存
+.npz
+.npy
